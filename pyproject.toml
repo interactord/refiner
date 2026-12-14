@@ -1,6 +1,6 @@
 [project]
 name = "macrodata-refiner"
-version = "0.3.9"
+version = "0.3.9+msgspec.1"
 description = "Refiner by Macrodata Labs, a data processing framework for Machine Learning large scale datasets"
 readme = "README.md"
 license = "Apache-2.0"
@@ -22,7 +22,6 @@ dependencies = [
     "httpx",
     "loguru",
     "numpy",
-    "orjson",
     "packaging",
     "pyarrow",
     "msgspec>=0.20.0",
